@@ -2,6 +2,8 @@
 import tkinter as tk
 from PIL import Image, ImageTk
 
+print("Pillow funcionando!")
+
 # CONFIGURAÇÕES DA JANELA
 
 window = tk.Tk()
@@ -28,8 +30,8 @@ frame_top = tk.Frame(
 )
 frame_top.pack(pady = (10, 20))
 
-image = Image.open(r"C:\Users\ALN\Downloads\python\JavaScript\Umbrella\Umbrella Logo.webp")
-image = image.resize((300, 300))
+image = Image.open(r"C:\Users\Alfre\Downloads\Umbrella Corporation\Logo.png")
+image = image.resize((400, 300))
 logo = ImageTk.PhotoImage(image)
 
 simbolo = tk.Label(
@@ -50,14 +52,14 @@ subtitle = tk.Label(
     frame_top, text = "CENTRO DE PESQUISA BIOLÓGICO",
     font = ("Arial", 10, "italic"),
     fg = "#FFFFFF",
-    bg = "#343232"
+    bg = "#121111"
 )
 subtitle.pack(pady = (5))
 
 # LOGIN USER
 
 frame_login = tk.Frame(
-    principal, bg = "#343232",
+    principal, bg = "#121111",
     padx = 45,
     pady = 45
 )
@@ -67,7 +69,7 @@ id = tk.Label(
     frame_login, text = "ACESSO RESTRITO",
     font = ("Arial", 16, "bold"),
     fg = "#FFFFFF",
-    bg = "#343232"
+    bg = "#121111"
 )
 id.pack(pady = (0, 20))
 
@@ -126,7 +128,7 @@ button = tk.Button(
     frame_login, text = "Entrar",
     font = ("Arial", 12, "bold"),
     fg = "#FFFFFF",
-    bg = "#151515",
+    bg = "#000000",
     activebackground = "#6B0606",
     activeforeground = "#FFFFFF",
     width = 27,
@@ -157,11 +159,11 @@ warning.pack(pady = 20)
 
 frame_historia = tk.Frame(
     window,
-    bg="#151515"
+    bg="#121111"
 )
 
 # Carregar imagem de fundo
-fundo = Image.open(r"C:\Users\ALN\Downloads\python\JavaScript\Umbrella\Empresa.jpg")
+fundo = Image.open(r"C:\Users\Alfre\Downloads\Umbrella Corporation\Empresa.jpg")
 fundo = fundo.resize((3000, 1000))
 imagem_fundo = ImageTk.PhotoImage(fundo)
 
@@ -181,7 +183,7 @@ background.place(
 # Painel dos dialogos
 quadro_dialogo = tk.Frame(
     frame_historia,
-    bg="#343232",
+    bg="#121111",
     padx=40,
     pady=40
 )
@@ -199,7 +201,7 @@ titulo_dialogo = tk.Label(
     text="MENSAGEM DA UMBRELLA CORPORATION",
     font=("Arial", 14, "bold"),
     fg="#C62828",
-    bg="#343232"
+    bg="#121111"
 )
 
 titulo_dialogo.pack(pady=5)
@@ -210,9 +212,9 @@ texto_historia = tk.Label(
     text="ACESSO AO BANCO DE DADOS AUTORIZADO.",
     font=("Arial", 12),
     fg="white",
-    bg="#292727",
+    bg="#1B1818",
     wraplength=580,
-    justify="left"
+    justify="center"
 )
 
 texto_historia.pack(pady=15)
